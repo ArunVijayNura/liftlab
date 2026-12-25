@@ -1,0 +1,13 @@
+true_lift,method,average_answer,typical_miss,worst_5pct_miss,range_holds_truth,found_an_effect
+0.0,Before and after,-0.0037,0.1376,0.2074,,
+0.0,Compare cities,0.007,0.0483,0.1783,,
+0.0,LiftLab,0.0004,0.0094,0.0293,0.955,0.02
+0.03,Before and after,0.0262,0.1417,0.2136,,
+0.03,Compare cities,0.0372,0.0498,0.1837,,
+0.03,LiftLab,0.0305,0.0097,0.0302,0.955,0.5
+0.05,Before and after,0.0461,0.1444,0.2178,,
+0.05,Compare cities,0.0573,0.0508,0.1872,,
+0.05,LiftLab,0.0505,0.0099,0.0308,0.955,0.91
+0.08,Before and after,0.076,0.1486,0.224,,
+0.08,Compare cities,0.0875,0.0522,0.1926,,
+0.08,LiftLab,0.0805,0.0101,0.0317,0.955,0.9975
