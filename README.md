@@ -2,6 +2,8 @@
 
 **Did the ads cause those sales, or were they coming anyway?** LiftLab plans a test that switches ads off in some cities, then reads the result with an honest range and a plain verdict.
 
+**[▶ Try it live](https://liftlab-geotest.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/liftlab/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/liftlab/actions/workflows/ci.yml)
+
 ![Reading a test](docs/img/read.png)
 
 > The sample markets are simulated, so the true answer is known and the method can be checked against it.
